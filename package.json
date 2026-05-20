@@ -1,0 +1,26 @@
+{
+  "name": "aigen-mastra-oabp-workflow",
+  "version": "1.0.0",
+  "description": "Mastra workflow for discovering OABP missions and submitting first-valid-match solutions.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "build": "tsc --noEmit",
+    "start": "tsx src/index.ts",
+    "start:live": "OABP_DRY_RUN=false tsx src/index.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.35.0",
+    "mastra": "^1.9.3",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
